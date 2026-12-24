@@ -21,3 +21,8 @@ dist-ssr
 *.sln
 *.sw?
 .env
+
+# Local settings and shared configuration templates
+.env
+.env.*
+!.env.example

@@ -2,7 +2,7 @@ import NeuralMap from './NeuralMap';
 import CodeStreamer from './CodeStreamer';
 import ResponsiveSimulator from './ResponsiveSimulator';
 import { useOrchestratorStore } from '../store/orchestratorStore';
-import { runOrchestration } from '../utils/orchestrationLogic';
+import { runOrchestration } from '../services/orchestration';
 import { Play, RotateCcw, ShieldCheck, Zap } from 'lucide-react';
 
 export default function ArchitectXDashboard() {
